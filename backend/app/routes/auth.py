@@ -30,11 +30,15 @@ async def signup(body: SignupRequest):
     return {"token": create_token(user["_id"]), "user": user_view(user)}
 
 
+DUMMY_HASH = hash_password("timing-safe-dummy-password")
+
+
 @router.post("/login")
 async def login(body: LoginRequest):
     user = await get_database().users.find_one({"email": body.email.lower()})
-    valid = user is not None and await asyncio.to_thread(verify_password, body.password, user["passwordHash"])
-    if not valid:
+    stored_hash = user["passwordHash"] if user else DUMMY_HASH
+    valid = await asyncio.to_thread(verify_password, body.password, stored_hash)
+    if not valid or user is None:
         raise HTTPException(401, "Email or password is incorrect.")
     return {"token": create_token(user["_id"]), "user": user_view(user)}
 
