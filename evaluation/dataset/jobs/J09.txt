@@ -1,0 +1,14 @@
+DevOps Trainee
+Sample Company 09
+
+Level: Entry level
+
+What you will do
+You will help automate our deployments and watch our servers.
+
+Requirements
+You must know Linux, Docker, Git, AWS.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Kubernetes, Python.

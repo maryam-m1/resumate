@@ -1,0 +1,14 @@
+Data Analyst Trainee
+Sample Company 05
+
+Level: Entry level
+
+What you will do
+You will prepare weekly reports and dashboards for the sales team.
+
+Requirements
+You must know SQL, Excel, Power BI.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Python.

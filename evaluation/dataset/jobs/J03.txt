@@ -1,0 +1,14 @@
+MERN Stack Developer
+Sample Company 03
+
+Level: Entry level
+
+What you will do
+You will build and maintain features across our web product.
+
+Requirements
+You must know MongoDB, Express, React, Node.js, Git.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Docker, AWS.

@@ -1,0 +1,14 @@
+Frontend Developer Intern
+Sample Company 02
+
+Level: Internship
+
+What you will do
+You will turn designs into web pages and fix layout bugs.
+
+Requirements
+You must know HTML, CSS, JavaScript, React.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+TypeScript, Figma.

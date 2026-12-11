@@ -1,0 +1,14 @@
+Junior Java Developer
+Sample Company 04
+
+Level: Entry level
+
+What you will do
+You will write backend services for our booking platform.
+
+Requirements
+You must know Java, Spring Boot, MySQL.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Docker, JUnit.

@@ -1,0 +1,14 @@
+PHP Laravel Developer
+Sample Company 10
+
+Level: Entry level
+
+What you will do
+You will add features to our online shop.
+
+Requirements
+You must know PHP, Laravel, MySQL, JavaScript.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Git, Vue.

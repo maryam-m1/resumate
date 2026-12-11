@@ -1,0 +1,536 @@
+{
+ "info": {
+  "name": "RESUMATE API",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "auth": {
+  "type": "bearer",
+  "bearer": [
+   {
+    "key": "token",
+    "value": "{{token}}",
+    "type": "string"
+   }
+  ]
+ },
+ "variable": [
+  {
+   "key": "baseUrl",
+   "value": "http://localhost:8000/api"
+  },
+  {
+   "key": "token",
+   "value": ""
+  },
+  {
+   "key": "resumeId",
+   "value": ""
+  },
+  {
+   "key": "jobId",
+   "value": ""
+  },
+  {
+   "key": "reportId",
+   "value": ""
+  },
+  {
+   "key": "letterId",
+   "value": ""
+  },
+  {
+   "key": "applicationId",
+   "value": ""
+  }
+ ],
+ "item": [
+  {
+   "name": "Authentication",
+   "item": [
+    {
+     "name": "Sign up",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/auth/signup",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"name\": \"Ayesha Khan\",\n  \"email\": \"ayesha@example.com\",\n  \"password\": \"password123\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      },
+      "auth": {
+       "type": "noauth"
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.token) pm.collectionVariables.set('token', data.token);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "Log in",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/auth/login",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"email\": \"ayesha@example.com\",\n  \"password\": \"password123\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      },
+      "auth": {
+       "type": "noauth"
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.token) pm.collectionVariables.set('token', data.token);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "Current user",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/auth/me"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Resumes",
+   "item": [
+    {
+     "name": "Upload resume (choose a PDF)",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/resumes",
+      "body": {
+       "mode": "formdata",
+       "formdata": [
+        {
+         "key": "file",
+         "type": "file",
+         "src": ""
+        }
+       ]
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.id) pm.collectionVariables.set('resumeId', data.id);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "List resumes",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/resumes"
+     }
+    },
+    {
+     "name": "Get resume",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/resumes/{{resumeId}}"
+     }
+    },
+    {
+     "name": "Rename resume",
+     "request": {
+      "method": "PUT",
+      "header": [],
+      "url": "{{baseUrl}}/resumes/{{resumeId}}",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"label\": \"My resume\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "Use for matching",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/resumes/{{resumeId}}/activate"
+     }
+    },
+    {
+     "name": "Delete resume",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": "{{baseUrl}}/resumes/{{resumeId}}"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Jobs",
+   "item": [
+    {
+     "name": "Save job",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/jobs",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"title\": \"Python Developer Intern\",\n  \"company\": \"Nexa Labs\",\n  \"link\": \"\",\n  \"description\": \"Python Developer Intern at Nexa Labs. You will build web features with our team. Required skills: Python, Django, REST APIs, SQL and Git. Docker is a plus.\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.id) pm.collectionVariables.set('jobId', data.id);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "List jobs",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/jobs"
+     }
+    },
+    {
+     "name": "Get job",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/jobs/{{jobId}}"
+     }
+    },
+    {
+     "name": "Search options",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/jobs/search/options"
+     }
+    },
+    {
+     "name": "Search Adzuna",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/jobs/search?keyword=python&location=London&country=gb&jobType=internship"
+     }
+    },
+    {
+     "name": "Delete job",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": "{{baseUrl}}/jobs/{{jobId}}"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Match reports",
+   "item": [
+    {
+     "name": "Match a pasted job",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/matches",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"job\": {\n    \"title\": \"Python Developer Intern\",\n    \"company\": \"Nexa Labs\",\n    \"link\": \"\",\n    \"description\": \"Python Developer Intern at Nexa Labs. You will build web features with our team. Required skills: Python, Django, REST APIs, SQL and Git. Docker is a plus.\"\n  }\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.id) pm.collectionVariables.set('reportId', data.id);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "Match a saved job",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/matches",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"jobId\": \"{{jobId}}\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.id) pm.collectionVariables.set('reportId', data.id);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "List reports",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/matches"
+     }
+    },
+    {
+     "name": "Get report",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/matches/{{reportId}}"
+     }
+    },
+    {
+     "name": "Write cover letter",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/matches/{{reportId}}/cover-letter",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"tone\": \"formal\",\n  \"length\": \"medium\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.id) pm.collectionVariables.set('letterId', data.id);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "Delete report",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": "{{baseUrl}}/matches/{{reportId}}"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Cover letters",
+   "item": [
+    {
+     "name": "Edit letter",
+     "request": {
+      "method": "PUT",
+      "header": [],
+      "url": "{{baseUrl}}/cover-letters/{{letterId}}",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"content\": \"Dear Hiring Manager,\\n\\nMy edited letter.\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "Export PDF",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/cover-letters/{{letterId}}/export?format=pdf"
+     }
+    },
+    {
+     "name": "Export Word",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/cover-letters/{{letterId}}/export?format=docx"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Tracker",
+   "item": [
+    {
+     "name": "Save application",
+     "request": {
+      "method": "POST",
+      "header": [],
+      "url": "{{baseUrl}}/applications",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"title\": \"Python Developer Intern\",\n  \"company\": \"Nexa Labs\",\n  \"deadline\": \"2027-01-20\",\n  \"status\": \"Pending\",\n  \"notes\": \"\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "const data = pm.response.json();",
+         "if (data.id) pm.collectionVariables.set('applicationId', data.id);"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "List applications",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/applications"
+     }
+    },
+    {
+     "name": "List by status",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/applications?status=Applied"
+     }
+    },
+    {
+     "name": "Change status",
+     "request": {
+      "method": "PATCH",
+      "header": [],
+      "url": "{{baseUrl}}/applications/{{applicationId}}",
+      "body": {
+       "mode": "raw",
+       "raw": "{\n  \"status\": \"Interview\"\n}",
+       "options": {
+        "raw": {
+         "language": "json"
+        }
+       }
+      }
+     }
+    },
+    {
+     "name": "Delete application",
+     "request": {
+      "method": "DELETE",
+      "header": [],
+      "url": "{{baseUrl}}/applications/{{applicationId}}"
+     }
+    },
+    {
+     "name": "Dashboard",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/dashboard"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Health",
+   "item": [
+    {
+     "name": "Health check",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": "{{baseUrl}}/health",
+      "auth": {
+       "type": "noauth"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

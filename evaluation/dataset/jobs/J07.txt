@@ -1,0 +1,14 @@
+Flutter Developer Intern
+Sample Company 07
+
+Level: Internship
+
+What you will do
+You will build screens for our delivery app.
+
+Requirements
+You must know Flutter, Dart, REST API.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Firebase, Git.

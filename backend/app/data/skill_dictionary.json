@@ -1,0 +1,457 @@
+{
+ "Python": [
+  "python3",
+  "python 3",
+  "python programming",
+  "core python"
+ ],
+ "Java": [
+  "core java",
+  "java programming"
+ ],
+ "JavaScript": [
+  "js",
+  "java script",
+  "es6",
+  "ecmascript",
+  "vanilla javascript"
+ ],
+ "TypeScript": [
+  "ts",
+  "type script"
+ ],
+ "C++": [
+  "cpp",
+  "c plus plus"
+ ],
+ "C#": [
+  "c sharp",
+  "csharp"
+ ],
+ "C": [
+  "c language",
+  "c programming"
+ ],
+ "Go": [
+  "golang"
+ ],
+ "Rust": [],
+ "Ruby": [],
+ "PHP": [],
+ "Kotlin": [],
+ "Swift": [],
+ "Dart": [],
+ "R": [
+  "r language",
+  "r programming"
+ ],
+ "MATLAB": [],
+ "Scala": [],
+ "Bash": [
+  "shell scripting",
+  "bash scripting",
+  "shell"
+ ],
+ "HTML": [
+  "html5",
+  "hyper text markup language"
+ ],
+ "CSS": [
+  "css3",
+  "cascading style sheets"
+ ],
+ "Sass": [
+  "scss"
+ ],
+ "Tailwind CSS": [
+  "tailwind",
+  "tailwindcss"
+ ],
+ "Bootstrap": [
+  "bootstrap 5"
+ ],
+ "Material UI": [
+  "mui"
+ ],
+ "React": [
+  "reactjs",
+  "react.js",
+  "react js"
+ ],
+ "React Native": [
+  "reactnative",
+  "react-native"
+ ],
+ "Next.js": [
+  "nextjs",
+  "next js",
+  "next"
+ ],
+ "Redux": [
+  "redux toolkit"
+ ],
+ "Angular": [
+  "angularjs",
+  "angular.js"
+ ],
+ "Vue": [
+  "vuejs",
+  "vue.js",
+  "vue js"
+ ],
+ "Svelte": [],
+ "jQuery": [],
+ "Node.js": [
+  "nodejs",
+  "node",
+  "node js"
+ ],
+ "Express": [
+  "expressjs",
+  "express.js"
+ ],
+ "NestJS": [
+  "nest.js",
+  "nest js"
+ ],
+ "Django": [
+  "django framework"
+ ],
+ "Django REST Framework": [
+  "drf"
+ ],
+ "Flask": [
+  "flask framework"
+ ],
+ "FastAPI": [
+  "fast api"
+ ],
+ "Spring Boot": [
+  "springboot",
+  "spring",
+  "spring framework"
+ ],
+ "ASP.NET": [
+  "asp.net core",
+  ".net",
+  ".net core",
+  "dotnet",
+  "asp .net"
+ ],
+ "Laravel": [],
+ "Ruby on Rails": [
+  "rails"
+ ],
+ "Flutter": [],
+ "Android": [
+  "android development",
+  "android studio"
+ ],
+ "iOS": [
+  "ios development"
+ ],
+ "REST API": [
+  "rest apis",
+  "restful api",
+  "restful apis",
+  "rest",
+  "rest api development",
+  "restful services",
+  "restful web services"
+ ],
+ "GraphQL": [],
+ "WebSockets": [
+  "websocket",
+  "socket.io"
+ ],
+ "Microservices": [
+  "microservice architecture",
+  "microservices architecture"
+ ],
+ "SQL": [
+  "structured query language",
+  "sql queries"
+ ],
+ "MySQL": [
+  "my sql"
+ ],
+ "PostgreSQL": [
+  "postgres",
+  "postgre sql"
+ ],
+ "SQL Server": [
+  "mssql",
+  "ms sql",
+  "microsoft sql server",
+  "ms sql server"
+ ],
+ "SQLite": [],
+ "Oracle Database": [
+  "oracle",
+  "oracle db"
+ ],
+ "MongoDB": [
+  "mongo",
+  "mongo db"
+ ],
+ "NoSQL": [
+  "no sql",
+  "nosql databases"
+ ],
+ "Redis": [],
+ "Firebase": [
+  "google firebase"
+ ],
+ "Elasticsearch": [
+  "elastic search"
+ ],
+ "Database Design": [
+  "relational database design",
+  "database modeling"
+ ],
+ "Git": [
+  "git version control"
+ ],
+ "GitHub": [
+  "git hub"
+ ],
+ "GitLab": [],
+ "Version Control": [
+  "version control systems"
+ ],
+ "Docker": [
+  "docker containers",
+  "containerization"
+ ],
+ "Kubernetes": [
+  "k8s"
+ ],
+ "CI/CD": [
+  "ci cd",
+  "cicd",
+  "continuous integration",
+  "ci/cd pipelines"
+ ],
+ "Jenkins": [],
+ "GitHub Actions": [],
+ "Terraform": [],
+ "AWS": [
+  "amazon web services"
+ ],
+ "Azure": [
+  "microsoft azure"
+ ],
+ "Google Cloud": [
+  "gcp",
+  "google cloud platform"
+ ],
+ "Linux": [
+  "unix",
+  "ubuntu"
+ ],
+ "Nginx": [],
+ "Machine Learning": [
+  "ml",
+  "machine learning algorithms"
+ ],
+ "Deep Learning": [
+  "dl"
+ ],
+ "Artificial Intelligence": [
+  "ai"
+ ],
+ "Natural Language Processing": [
+  "nlp"
+ ],
+ "Computer Vision": [
+  "cv models"
+ ],
+ "Generative AI": [
+  "gen ai",
+  "genai"
+ ],
+ "Large Language Models": [
+  "llm",
+  "llms",
+  "large language model"
+ ],
+ "Retrieval Augmented Generation": [
+  "rag",
+  "retrieval-augmented generation"
+ ],
+ "Prompt Engineering": [],
+ "LangChain": [
+  "lang chain"
+ ],
+ "LangGraph": [
+  "lang graph"
+ ],
+ "Hugging Face": [
+  "huggingface",
+  "hugging face transformers"
+ ],
+ "Sentence Transformers": [],
+ "PyTorch": [
+  "torch"
+ ],
+ "TensorFlow": [
+  "tensor flow"
+ ],
+ "Keras": [],
+ "Scikit-learn": [
+  "sklearn",
+  "scikit learn"
+ ],
+ "OpenCV": [
+  "open cv"
+ ],
+ "Pandas": [],
+ "NumPy": [
+  "numpy"
+ ],
+ "Matplotlib": [],
+ "Seaborn": [],
+ "Data Analysis": [
+  "data analytics"
+ ],
+ "Data Visualization": [
+  "data visualisation"
+ ],
+ "Data Science": [],
+ "Data Structures and Algorithms": [
+  "dsa",
+  "data structures",
+  "algorithms",
+  "data structures & algorithms"
+ ],
+ "Statistics": [
+  "statistical analysis"
+ ],
+ "Power BI": [
+  "powerbi"
+ ],
+ "Tableau": [],
+ "Excel": [
+  "microsoft excel",
+  "ms excel"
+ ],
+ "Microsoft Office": [
+  "ms office"
+ ],
+ "Apache Spark": [
+  "spark",
+  "pyspark"
+ ],
+ "Hadoop": [],
+ "Airflow": [
+  "apache airflow"
+ ],
+ "ETL": [
+  "etl pipelines"
+ ],
+ "Web Scraping": [],
+ "BeautifulSoup": [
+  "beautiful soup",
+  "bs4"
+ ],
+ "Object Oriented Programming": [
+  "oop",
+  "object-oriented programming",
+  "oops",
+  "object oriented design"
+ ],
+ "Design Patterns": [],
+ "System Design": [],
+ "Software Engineering": [],
+ "Software Testing": [
+  "manual testing",
+  "testing"
+ ],
+ "Unit Testing": [
+  "unit tests"
+ ],
+ "Test Automation": [
+  "automated testing",
+  "automation testing"
+ ],
+ "Selenium": [],
+ "Cypress": [],
+ "pytest": [],
+ "Jest": [],
+ "JUnit": [],
+ "Postman": [],
+ "API Integration": [
+  "api integrations"
+ ],
+ "Agile": [
+  "agile methodology",
+  "agile methodologies"
+ ],
+ "Scrum": [],
+ "Jira": [],
+ "Figma": [],
+ "UI/UX Design": [
+  "ui/ux",
+  "ui ux",
+  "ux design",
+  "ui design"
+ ],
+ "Adobe Photoshop": [
+  "photoshop"
+ ],
+ "Adobe Illustrator": [
+  "illustrator"
+ ],
+ "WordPress": [
+  "word press"
+ ],
+ "Shopify": [],
+ "SEO": [
+  "search engine optimization"
+ ],
+ "Digital Marketing": [],
+ "Content Writing": [],
+ "JWT": [
+  "json web tokens",
+  "jwt authentication"
+ ],
+ "OAuth": [
+  "oauth2",
+  "oauth 2.0"
+ ],
+ "Cybersecurity": [
+  "cyber security",
+  "information security"
+ ],
+ "Network Security": [],
+ "Computer Networks": [
+  "networking"
+ ],
+ "Operating Systems": [],
+ "Vercel": [],
+ "Render": [],
+ "Heroku": [],
+ "Vite": [],
+ "Webpack": [],
+ "npm": [],
+ "Communication": [
+  "communication skills",
+  "verbal communication",
+  "written communication"
+ ],
+ "Teamwork": [
+  "team work",
+  "collaboration",
+  "team player"
+ ],
+ "Problem Solving": [
+  "problem-solving",
+  "problem solving skills"
+ ],
+ "Leadership": [
+  "leadership skills",
+  "team leadership"
+ ],
+ "Time Management": [],
+ "Project Management": []
+}

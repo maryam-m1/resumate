@@ -1,0 +1,46 @@
+jobSkill,resumeSkill,label
+Django,Flask,Partially Matched
+FastAPI,Flask,Partially Matched
+React,Vue,Partially Matched
+React,Angular,Partially Matched
+MySQL,PostgreSQL,Partially Matched
+MySQL,SQL Server,Partially Matched
+MongoDB,Firebase,Partially Matched
+AWS,Azure,Partially Matched
+AWS,Google Cloud,Partially Matched
+TensorFlow,PyTorch,Partially Matched
+TensorFlow,Keras,Partially Matched
+Docker,Kubernetes,Partially Matched
+Pandas,NumPy,Partially Matched
+Power BI,Tableau,Partially Matched
+Laravel,PHP,Partially Matched
+Spring Boot,Java,Partially Matched
+Machine Learning,Deep Learning,Partially Matched
+Selenium,Automation Testing,Partially Matched
+GitHub,GitLab,Partially Matched
+Unit Testing,Integration Testing,Partially Matched
+Relational Databases,Relational Database Design,Matched
+Object Oriented Design,Object Oriented Programming Design,Matched
+Automated Testing,Test Automation,Matched
+Data Visualisation,Data Visualization Charts,Matched
+Web Development,Website Development,Matched
+Responsive Web Design,Responsive Website Design,Matched
+Natural Language Processing Models,Natural Language Processing,Matched
+Mobile App Development,Mobile Application Development,Matched
+Technical Documentation,Technical Documentation Writing,Matched
+Customer Support,Customer Service Support,Matched
+Python,HTML,Missing
+Python,Figma,Missing
+Docker,CSS,Missing
+SQL,Photoshop,Missing
+Java,Excel,Missing
+Kubernetes,Communication,Missing
+React,Linux,Missing
+Machine Learning,Bootstrap,Missing
+Figma,MySQL,Missing
+Git,Teamwork,Missing
+Selenium,Pandas,Missing
+Flutter,Power BI,Missing
+AWS,Word Processing,Missing
+Django,Leadership,Missing
+Spring Boot,Illustration,Missing

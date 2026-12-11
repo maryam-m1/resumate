@@ -1,0 +1,14 @@
+Machine Learning Intern
+Sample Company 06
+
+Level: Internship
+
+What you will do
+You will clean data and train models with our research team.
+
+Requirements
+You must know Python, Machine Learning, Pandas, Scikit-learn.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Deep Learning, TensorFlow.

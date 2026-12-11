@@ -1,0 +1,353 @@
+{
+ "R01": {
+  "degree": [
+   "BS Software Engineering"
+  ],
+  "institution": [
+   "University of the Punjab"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "Library Manager"
+  ],
+  "certification": [],
+  "skills": [
+   "Python",
+   "C++",
+   "HTML",
+   "CSS",
+   "SQL",
+   "Git"
+  ]
+ },
+ "R02": {
+  "degree": [
+   "BS Computer Science"
+  ],
+  "institution": [
+   "FAST National University"
+  ],
+  "jobTitle": [
+   "Frontend Intern"
+  ],
+  "company": [
+   "Pixel Desk"
+  ],
+  "project": [
+   "Chat Room"
+  ],
+  "certification": [],
+  "skills": [
+   "JavaScript",
+   "ReactJS",
+   "Node.js",
+   "Express.js",
+   "MongoDB",
+   "Git"
+  ]
+ },
+ "R03": {
+  "degree": [
+   "BS Software Engineering"
+  ],
+  "institution": [
+   "COMSATS University Islamabad"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "Hostel Booking"
+  ],
+  "certification": [],
+  "skills": [
+   "Java",
+   "Spring Boot",
+   "MySQL",
+   "Git",
+   "JUnit"
+  ]
+ },
+ "R04": {
+  "degree": [
+   "BS Data Science"
+  ],
+  "institution": [
+   "FAST National University"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "House Price Model"
+  ],
+  "certification": [
+   "Machine Learning Basics"
+  ],
+  "skills": [
+   "Python",
+   "Pandas",
+   "NumPy",
+   "Scikit-learn",
+   "SQL",
+   "Matplotlib"
+  ]
+ },
+ "R05": {
+  "degree": [
+   "BS Information Technology"
+  ],
+  "institution": [
+   "University of the Punjab"
+  ],
+  "jobTitle": [
+   "Web Designer"
+  ],
+  "company": [
+   "Campus Media Club"
+  ],
+  "project": [
+   "Bakery Website"
+  ],
+  "certification": [],
+  "skills": [
+   "HTML5",
+   "CSS3",
+   "JavaScript",
+   "Bootstrap",
+   "Figma"
+  ]
+ },
+ "R06": {
+  "degree": [
+   "BS Computer Science"
+  ],
+  "institution": [
+   "UET Lahore"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "Expense API"
+  ],
+  "certification": [],
+  "skills": [
+   "Python",
+   "Flask",
+   "PostgreSQL",
+   "Docker",
+   "Git",
+   "Linux"
+  ]
+ },
+ "R07": {
+  "degree": [
+   "BS Software Engineering"
+  ],
+  "institution": [
+   "FAST National University"
+  ],
+  "jobTitle": [
+   "Mobile App Intern"
+  ],
+  "company": [
+   "Blue Kite Apps"
+  ],
+  "project": [
+   "Habit Tracker"
+  ],
+  "certification": [],
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "Git"
+  ]
+ },
+ "R08": {
+  "degree": [
+   "BS Computer Science"
+  ],
+  "institution": [
+   "University of the Punjab"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "Clinic Desk"
+  ],
+  "certification": [],
+  "skills": [
+   "C#",
+   "ASP.NET",
+   "SQL Server",
+   "HTML",
+   "CSS"
+  ]
+ },
+ "R09": {
+  "degree": [
+   "BS Data Science"
+  ],
+  "institution": [
+   "COMSATS University Islamabad"
+  ],
+  "jobTitle": [
+   "Research Assistant"
+  ],
+  "company": [
+   "University AI Lab"
+  ],
+  "project": [
+   "Urdu Sentiment"
+  ],
+  "certification": [],
+  "skills": [
+   "Python",
+   "TensorFlow",
+   "Deep Learning",
+   "NLP",
+   "Pandas",
+   "Git"
+  ]
+ },
+ "R10": {
+  "degree": [
+   "BS Information Technology"
+  ],
+  "institution": [
+   "UET Lahore"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "Server Monitor"
+  ],
+  "certification": [
+   "Cloud Practitioner"
+  ],
+  "skills": [
+   "Linux",
+   "Docker",
+   "AWS",
+   "Git",
+   "Bash"
+  ]
+ },
+ "R11": {
+  "degree": [
+   "BS Software Engineering"
+  ],
+  "institution": [
+   "University of the Punjab"
+  ],
+  "jobTitle": [
+   "QA Intern"
+  ],
+  "company": [
+   "Test Yard"
+  ],
+  "project": [
+   "Shop Test Suite"
+  ],
+  "certification": [],
+  "skills": [
+   "Manual Testing",
+   "Selenium",
+   "Java",
+   "SQL",
+   "Jira"
+  ]
+ },
+ "R12": {
+  "degree": [
+   "BS Computer Science"
+  ],
+  "institution": [
+   "COMSATS University Islamabad"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "Recipe Finder"
+  ],
+  "certification": [],
+  "skills": [
+   "TypeScript",
+   "React.js",
+   "Next.js",
+   "Tailwind CSS",
+   "Git"
+  ]
+ },
+ "R13": {
+  "degree": [
+   "BS Data Science"
+  ],
+  "institution": [
+   "University of the Punjab"
+  ],
+  "jobTitle": [
+   "Data Intern"
+  ],
+  "company": [
+   "Metro Traders"
+  ],
+  "project": [
+   "Sales Dashboard"
+  ],
+  "certification": [],
+  "skills": [
+   "SQL",
+   "Excel",
+   "Power BI",
+   "Python"
+  ]
+ },
+ "R14": {
+  "degree": [
+   "BS Software Engineering"
+  ],
+  "institution": [
+   "UET Lahore"
+  ],
+  "jobTitle": [],
+  "company": [],
+  "project": [
+   "Tutor Finder"
+  ],
+  "certification": [],
+  "skills": [
+   "PHP",
+   "Laravel",
+   "MySQL",
+   "JavaScript",
+   "Git"
+  ]
+ },
+ "R15": {
+  "degree": [
+   "BS Computer Science"
+  ],
+  "institution": [
+   "FAST National University"
+  ],
+  "jobTitle": [
+   "Backend Intern"
+  ],
+  "company": [
+   "Green Stack"
+  ],
+  "project": [
+   "Job Board"
+  ],
+  "certification": [],
+  "skills": [
+   "Python",
+   "Django",
+   "REST API",
+   "PostgreSQL",
+   "Docker",
+   "Git"
+  ]
+ }
+}

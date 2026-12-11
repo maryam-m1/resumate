@@ -1,0 +1,118 @@
+{
+ "J01": {
+  "required": [
+   "Python",
+   "Django",
+   "REST API",
+   "SQL",
+   "Git"
+  ],
+  "preferred": [
+   "Docker"
+  ]
+ },
+ "J02": {
+  "required": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "React"
+  ],
+  "preferred": [
+   "TypeScript",
+   "Figma"
+  ]
+ },
+ "J03": {
+  "required": [
+   "MongoDB",
+   "Express",
+   "React",
+   "Node.js",
+   "Git"
+  ],
+  "preferred": [
+   "Docker",
+   "AWS"
+  ]
+ },
+ "J04": {
+  "required": [
+   "Java",
+   "Spring Boot",
+   "MySQL"
+  ],
+  "preferred": [
+   "Docker",
+   "JUnit"
+  ]
+ },
+ "J05": {
+  "required": [
+   "SQL",
+   "Excel",
+   "Power BI"
+  ],
+  "preferred": [
+   "Python"
+  ]
+ },
+ "J06": {
+  "required": [
+   "Python",
+   "Machine Learning",
+   "Pandas",
+   "Scikit-learn"
+  ],
+  "preferred": [
+   "Deep Learning",
+   "TensorFlow"
+  ]
+ },
+ "J07": {
+  "required": [
+   "Flutter",
+   "Dart",
+   "REST API"
+  ],
+  "preferred": [
+   "Firebase",
+   "Git"
+  ]
+ },
+ "J08": {
+  "required": [
+   "Manual Testing",
+   "Selenium",
+   "SQL"
+  ],
+  "preferred": [
+   "Jira",
+   "Git"
+  ]
+ },
+ "J09": {
+  "required": [
+   "Linux",
+   "Docker",
+   "Git",
+   "AWS"
+  ],
+  "preferred": [
+   "Kubernetes",
+   "Python"
+  ]
+ },
+ "J10": {
+  "required": [
+   "PHP",
+   "Laravel",
+   "MySQL",
+   "JavaScript"
+  ],
+  "preferred": [
+   "Git",
+   "Vue"
+  ]
+ }
+}

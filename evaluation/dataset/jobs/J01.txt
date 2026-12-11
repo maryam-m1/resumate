@@ -1,0 +1,14 @@
+Python Developer Intern
+Sample Company 01
+
+Level: Internship
+
+What you will do
+You will help build web features for our customer portal and write tests for your own code.
+
+Requirements
+You must know Python, Django, REST API, SQL, Git.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Docker.

@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/schibsted-grotesk';
+@import '@fontsource-variable/source-serif-4';
+
+@theme {
+  --font-sans: 'Schibsted Grotesk Variable', system-ui, sans-serif;
+  --font-letter: 'Source Serif 4 Variable', Georgia, serif;
+  --color-ink: #17205a;
+  --color-ink-deep: #0f1540;
+  --color-desk: #e8ecf5;
+  --color-tint: #f4f6fb;
+  --color-rule: #c6cfe4;
+  --color-text: #1d2340;
+  --color-quiet: #555e80;
+  --color-pass: #1b6b40;
+  --color-pass-tint: #e4f3ea;
+  --color-half: #8a5700;
+  --color-half-tint: #fdf1da;
+  --color-pen: #c0161d;
+  --color-pen-tint: #fdeaea;
+}
+
+@layer base {
+  html { color: var(--color-text); background: var(--color-desk); font-family: var(--font-sans); }
+  body { min-height: 100vh; font-size: 1rem; line-height: 1.55; }
+  h1, h2, h3 { color: var(--color-ink); line-height: 1.2; text-wrap: balance; }
+  h1 { font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 750; letter-spacing: -0.02em; }
+  h2 { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; }
+  h3 { font-size: 1.05rem; font-weight: 650; }
+  button, select, summary, [role='tab'] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid #5b78ff; outline-offset: 2px; }
+  a.link, button.link { color: var(--color-ink); text-decoration: underline; text-underline-offset: 3px; font-weight: 550; }
+  a.link:hover, button.link:hover { text-decoration-thickness: 2px; }
+}
+
+@layer components {
+  .sheet { background: #fff; border: 1px solid var(--color-rule); border-radius: 3px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.5rem 1.1rem; border-radius: 6px; font-weight: 620; border: 1.5px solid var(--color-ink); background: #fff; color: var(--color-ink); text-align: center; }
+  .btn:hover:not(:disabled) { background: var(--color-tint); }
+  .btn:disabled { opacity: 0.55; }
+  .btn-main { background: var(--color-ink); color: #fff; }
+  .btn-main:hover:not(:disabled) { background: var(--color-ink-deep); }
+  .btn-danger { border-color: var(--color-pen); color: var(--color-pen); }
+  .btn-danger:hover:not(:disabled) { background: var(--color-pen-tint); }
+  .btn-small { min-height: 2.25rem; padding: 0.25rem 0.75rem; font-size: 0.9rem; }
+  .field { width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; border: 1.5px solid #8e99bd; border-radius: 6px; background: #fff; color: var(--color-text); }
+  .field:focus { border-color: var(--color-ink); }
+  .field::placeholder { color: #767f9f; }
+  .label { display: block; margin-bottom: 0.3rem; font-weight: 600; font-size: 0.925rem; color: var(--color-ink); }
+}
+
+dialog::backdrop { background: rgb(23 32 90 / 0.25); backdrop-filter: blur(6px); }
+
+.penStroke { stroke-dasharray: 1; stroke-dashoffset: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .penDraw { animation: penDraw 0.9s 0.25s cubic-bezier(0.5, 0, 0.2, 1) backwards; }
+  @keyframes penDraw { from { stroke-dashoffset: 1; } }
+}

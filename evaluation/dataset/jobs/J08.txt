@@ -1,0 +1,14 @@
+QA Engineer Intern
+Sample Company 08
+
+Level: Internship
+
+What you will do
+You will test new releases and report bugs clearly.
+
+Requirements
+You must know Manual Testing, Selenium, SQL.
+BS in Computer Science, Software Engineering or a related field.
+
+Nice to have
+Jira, Git.
